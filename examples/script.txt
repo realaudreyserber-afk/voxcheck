@@ -1,0 +1,4 @@
+# One spoken line per line. Lines starting with # are ignored.
+Welcome to the channel.
+Today we fix a leaking tap in 120 seconds.
+You only need one wrench.

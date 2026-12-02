@@ -1,0 +1,105 @@
+{
+  "language": "en",
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "to",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "word": "the",
+      "start": 0.8,
+      "end": 1.1
+    },
+    {
+      "word": "channel.",
+      "start": 1.2,
+      "end": 1.5
+    },
+    {
+      "word": "Don't",
+      "start": 1.6,
+      "end": 1.9
+    },
+    {
+      "word": "forget",
+      "start": 2.0,
+      "end": 2.3
+    },
+    {
+      "word": "to",
+      "start": 2.4,
+      "end": 2.7
+    },
+    {
+      "word": "like",
+      "start": 2.8,
+      "end": 3.1
+    },
+    {
+      "word": "and",
+      "start": 3.2,
+      "end": 3.5
+    },
+    {
+      "word": "subscribe",
+      "start": 3.6,
+      "end": 3.9
+    },
+    {
+      "word": "right",
+      "start": 4.0,
+      "end": 4.3
+    },
+    {
+      "word": "now.",
+      "start": 4.4,
+      "end": 4.7
+    },
+    {
+      "word": "Today",
+      "start": 4.8,
+      "end": 5.1
+    },
+    {
+      "word": "we",
+      "start": 5.2,
+      "end": 5.5
+    },
+    {
+      "word": "fix.",
+      "start": 5.6,
+      "end": 5.9
+    },
+    {
+      "word": "You",
+      "start": 6.0,
+      "end": 6.3
+    },
+    {
+      "word": "only",
+      "start": 6.4,
+      "end": 6.7
+    },
+    {
+      "word": "need",
+      "start": 6.8,
+      "end": 7.1
+    },
+    {
+      "word": "one",
+      "start": 7.2,
+      "end": 7.5
+    },
+    {
+      "word": "wrench.",
+      "start": 7.6,
+      "end": 7.9
+    }
+  ]
+}
